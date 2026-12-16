@@ -1,0 +1,17 @@
+{
+  "name": "tempmail-here/sdk",
+  "description": "Typed PHP client for the TempMail.here temporary email API",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://tempmail.here/docs/",
+  "require": {
+    "php": "^8.2",
+    "ext-curl": "*"
+  },
+  "autoload": {
+    "psr-4": {"TempMailHere\\": "src/"},
+    "classmap": ["src/Responses.php"]
+  },
+  "scripts": {"test": "php tests/run.php"},
+  "archive": {"exclude": ["/.github", "/tests", "/fixtures.json"]}
+}
