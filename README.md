@@ -2,23 +2,21 @@
 
 Receive temporary email in applications you control. This synchronous [TempMail.here](https://tempmail.here/) client covers all 11 [public API operations](https://tempmail.here/docs/) with typed responses, bounded polling and binary downloads.
 
-## Install from source
+## Install
 
-Use PHP 8.2 or newer with ext-curl and Composer. To try the checkout directly:
+Use PHP 8.2 or newer with ext-curl and Composer. Install the [Packagist package](https://packagist.org/packages/tempmail-here/sdk) in your application directory.
 
 ```sh
-git clone https://github.com/tempmail-here/tempmail-php.git
-cd tempmail-php
-composer install
+composer require tempmail-here/sdk:0.1.0
 ```
 
-For an existing application, add the checkout as a Composer path repository and require `tempmail-here/sdk:@dev`. Pin a reviewed revision of the checkout. A Packagist release is not required.
+To run the repository examples, clone this repository and run `composer install` in its root.
 
 ## Quick start
 
 Create a read-only key in [API keys](https://tempmail.here/account/api-keys/) with active Premium. Set TEMPMAIL_KEY in your server's secret manager. You can also pass the key to the Client constructor. Only creation and deletion require read/write access.
 
-Run `php examples/usage.php` to check the remaining quota. In your application, load Composer's autoloader and call:
+From the checkout, run `php examples/usage.php` to check the remaining quota. In your application, load Composer's autoloader and call:
 
 ```php
 use TempMailHere\ApiError;
